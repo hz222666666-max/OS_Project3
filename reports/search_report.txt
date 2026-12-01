@@ -1,0 +1,55 @@
+===== SEARCH AND TEXT PROCESSING REPORT =====
+
+Date: Tue Dec  1 04:10:47 PM EET 2026
+
+===== Find files by name =====
+/home/habiba/OS_Project/Search_Test/file1.txt
+
+===== Find text files =====
+/home/habiba/OS_Project/Search_Test/file2.txt
+/home/habiba/OS_Project/Search_Test/file1.txt
+
+===== Search for Linux =====
+/home/habiba/OS_Project/Search_Test/file1.txt:1:Linux is an operating system.
+/home/habiba/OS_Project/Search_Test/file1.txt:2:Linux is powerful.
+/home/habiba/OS_Project/Search_Test/file1.txt:3:Bash is used in Linux.
+/home/habiba/OS_Project/Search_Test/file2.txt:1:Linux commands are useful.
+/home/habiba/OS_Project/Search_Test/file2.txt:3:Linux supports multiple users.
+
+===== Head =====
+Linux is an operating system.
+Linux is powerful.
+
+===== Tail =====
+Linux supports multiple users.
+Text processing is important.
+
+===== Sort =====
+Bash is used in Linux.
+Linux is an operating system.
+Linux is powerful.
+Operating systems manage hardware.
+
+===== Sort and Uniq =====
+Bash is used in Linux.
+Linux is an operating system.
+Linux is powerful.
+Operating systems manage hardware.
+
+===== Word Count =====
+  4  17 107 /home/habiba/OS_Project/Search_Test/file1.txt
+
+===== Count Linux matching lines =====
+/home/habiba/OS_Project/Search_Test/file1.txt:3
+/home/habiba/OS_Project/Search_Test/file2.txt:2
+
+===== Count text files =====
+2
+
+===== Pipeline Example =====
+Bash is used in Linux.
+Linux commands are useful.
+Linux is an operating system.
+Linux is powerful.
+Linux supports multiple users.
+
