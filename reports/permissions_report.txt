@@ -1,0 +1,41 @@
+===== PERMISSIONS AND USER/GROUP REPORT =====
+
+Date: Tue Dec  1 04:14:53 PM EET 2026
+
+===== File Permissions =====
+-rw-r----- 1 habiba habiba 33 Dec  1 16:14 /home/habiba/OS_Project/Permissions_Test/test_file.txt
+drwxr-x--- 2 habiba habiba 4096 Dec  1 16:14 /home/habiba/OS_Project/Permissions_Test/test_directory
+
+===== Stat Information =====
+  File: /home/habiba/OS_Project/Permissions_Test/test_file.txt
+  size: 33        	Blocks: 8          IO Block: 4096   regular file
+Device: 8,2	Inode: 525197      Links: 1
+Access: (0640/-rw-r-----)  Uid: ( 1000/  habiba)   Gid: ( 1000/  habiba)
+Access: 2026-12-01 16:14:53.592115104 +0200
+Modify: 2026-12-01 16:14:53.594178512 +0200
+Change: 2026-12-01 16:14:53.648115686 +0200
+ Birth: 2026-12-01 16:14:53.592115104 +0200
+
+===== User Information =====
+habiba
+uid=1000(habiba) gid=1000(habiba) groups=1000(habiba),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),111(lpadmin),114(lxd)
+habiba adm cdrom sudo dip plugdev users lpadmin lxd
+
+===== User Account =====
+habiba:x:1000:1000:habiba:/home/habiba:/bin/bash
+
+===== Group Information =====
+habiba:x:1000:
+
+===== Permission Explanation =====
+640 = Owner read/write, group read, others none
+750 = Owner read/write/execute, group read/execute, others none
+
+===== Administration Commands =====
+sudo useradd username
+sudo groupadd groupname
+sudo usermod -aG groupname username
+id username
+getent group groupname
+
+No system users or groups were modified.
