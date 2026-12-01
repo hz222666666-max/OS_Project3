@@ -1,0 +1,230 @@
+===== SYSTEM INFORMATION REPORT =====
+===== Current User =====
+habiba
+===== Date and Time =====
+Tue Dec  1 04:17:35 PM EET 2026
+===== Hostname =====
+habiba-VirtualBox
+===== Current Directory =====
+/home/habiba/OS_Project
+===== Disk Space =====
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           530M  2.4M  528M   1% /run
+/dev/sda2        25G   10G   14G  44% /
+tmpfs           1.3G     0  1.3G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.3G   24K  1.3G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           265M  100K  265M   1% /run/user/1000
+/dev/sr0         51M   51M     0 100% /run/media/habiba/VBox_GAs_7.2.20
+===== Memory Information =====
+               total        used        free      shared  buff/cache   available
+Mem:           2.6Gi       1.4Gi       172Mi        50Mi       1.2Gi       1.2Gi
+Swap:          2.9Gi       932Ki       2.9Gi
+===== Running Processes =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.6  25320 16760 ?        Ss   09:16   0:07 /usr/lib/systemd/systemd --switched-root --system --deserialize=52 splash
+root           2  0.0  0.0      0     0 ?        S    09:16   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    09:16   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   09:16   0:01 [kworker/0:0H-kblockd]
+root          12  0.0  0.0      0     0 ?        I    09:16   0:00 [kworker/u8:0-ipv6_addrconf]
+root          13  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-mm_percpu_wq]
+root          14  0.0  0.0      0     0 ?        S    09:16   0:05 [ksoftirqd/0]
+root          15  0.0  0.0      0     0 ?        I    09:16   0:05 [rcu_preempt]
+root          16  0.0  0.0      0     0 ?        S    09:16   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          17  0.0  0.0      0     0 ?        S    09:16   0:00 [rcu_exp_gp_kthread_worker]
+root          18  0.0  0.0      0     0 ?        S    09:16   0:01 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    09:16   0:00 [kprobe-optimizer]
+root          20  0.0  0.0      0     0 ?        S    09:16   0:00 [idle_inject/0]
+root          21  0.0  0.0      0     0 ?        S    09:16   0:00 [cpuhp/0]
+root          22  0.0  0.0      0     0 ?        S    09:16   0:00 [cpuhp/1]
+root          23  0.0  0.0      0     0 ?        S    09:16   0:00 [idle_inject/1]
+root          24  0.0  0.0      0     0 ?        S    09:16   0:00 [migration/1]
+root          25  0.0  0.0      0     0 ?        S    09:16   0:12 [ksoftirqd/1]
+root          30  0.0  0.0      0     0 ?        S    09:16   0:00 [kdevtmpfs]
+root          31  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-inet_frag_wq]
+root          32  0.0  0.0      0     0 ?        I    09:16   0:00 [rcu_tasks_kthread]
+root          33  0.0  0.0      0     0 ?        I    09:16   0:00 [rcu_tasks_rude_kthread]
+root          34  0.0  0.0      0     0 ?        S    09:16   0:00 [kauditd]
+root          35  0.0  0.0      0     0 ?        S    09:16   0:00 [khungtaskd]
+root          36  0.0  0.0      0     0 ?        S    09:16   0:00 [oom_reaper]
+root          39  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-writeback]
+root          40  0.0  0.0      0     0 ?        S    09:16   0:06 [kcompactd0]
+root          41  0.0  0.0      0     0 ?        SN   09:16   0:00 [ksmd]
+root          42  0.0  0.0      0     0 ?        SN   09:16   0:00 [khugepaged]
+root          43  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-kblockd]
+root          44  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-blkcg_punt_bio]
+root          45  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-kintegrityd]
+root          46  0.0  0.0      0     0 ?        S    09:16   0:00 [irq/9-acpi]
+root          47  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-tpm_dev_wq]
+root          48  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-ata_sff]
+root          49  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-md_bitmap]
+root          50  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-md_llbitmap_io]
+root          51  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-md_llbitmap_unplug]
+root          52  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-edac-poller]
+root          53  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-devfreq_wq]
+root          54  0.0  0.0      0     0 ?        S    09:16   0:00 [watchdogd]
+root          55  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-quota_events_unbound]
+root          57  0.0  0.0      0     0 ?        S    09:16   0:00 [kswapd0]
+root          58  0.0  0.0      0     0 ?        S    09:16   0:00 [ecryptfs-kthread]
+root          59  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-kthrotld]
+root          60  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-acpi_thermal_pm]
+root          63  0.0  0.0      0     0 ?        S    09:16   0:00 [scsi_eh_0]
+root          64  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-scsi_tmf_0]
+root          65  0.0  0.0      0     0 ?        S    09:16   0:00 [scsi_eh_1]
+root          66  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-scsi_tmf_1]
+root          69  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-mld]
+root          70  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-ipv6_addrconf]
+root          71  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-kstrp]
+root          72  0.0  0.0      0     0 ?        I    09:16   0:00 [kworker/u8:1-ipv6_addrconf]
+root          74  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/u11:0]
+root          75  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/u12:0-ttm]
+root          76  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/u13:0-ttm]
+root          88  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-charger_manager]
+root         291  0.0  0.0      0     0 ?        S    09:16   0:00 [scsi_eh_2]
+root         292  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-scsi_tmf_2]
+root         311  0.0  0.0      0     0 ?        S    09:16   0:02 [jbd2/sda2-8]
+root         312  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-ext4-rsv-conversion]
+root         364  0.0  0.7  51264 20108 ?        S<s  09:16   0:01 /usr/lib/systemd/systemd-journald
+systemd+     405  0.0  0.2  16808  7676 ?        Ss   09:16   0:13 /usr/lib/systemd/systemd-oomd
+systemd+     406  0.0  0.5  22528 15036 ?        Ss   09:16   0:01 /usr/lib/systemd/systemd-resolved
+root         411  0.0  0.5  42004 15704 ?        Ss   09:16   0:00 /usr/lib/systemd/systemd-udevd
+root         413  0.0  0.0      0     0 ?        S    09:16   0:00 [psimon]
+root         841  0.0  0.0      0     0 ?        S    09:16   0:00 [irq/18-vmwgfx]
+root         843  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/R-ttm]
+avahi        848  0.0  0.1   6744  4852 ?        Ss   09:16   0:00 avahi-daemon: running [habiba-VirtualBox.local]
+root         850  0.0  0.0   2888  2008 ?        Ss   09:16   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+message+     853  0.0  0.3  12000  8884 ?        Ss   09:16   0:16 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         862  0.0  1.1  49432 30220 ?        Ss   09:16   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+polkitd      865  0.0  0.4 389476 12792 ?        Ssl  09:16   0:02 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root         876  0.3  1.5 1886392 41496 ?       Ssl  09:16   1:21 /usr/lib/snapd/snapd
+root         886  0.0  0.3 312216  8556 ?        Ssl  09:16   0:01 /usr/libexec/accounts-daemon
+root         887  0.0  0.1   9660  3360 ?        Ss   09:16   0:00 /usr/sbin/cron -f -P
+root         890  0.0  0.2 310600  7944 ?        Ssl  09:16   0:00 /usr/libexec/switcheroo-control
+root         906  0.0  0.3  18624  9808 ?        Ss   09:16   0:03 /usr/lib/systemd/systemd-logind
+root         909  0.0  0.5 543892 16108 ?        Ssl  09:16   0:01 /usr/libexec/udisks2/udisksd
+avahi        942  0.0  0.0   6564  1640 ?        S    09:16   0:00 avahi-daemon: chroot helper
+syslog       982  0.0  0.2 220604  6488 ?        Ssl  09:16   0:00 /usr/sbin/rsyslogd -n -iNONE
+_chrony     1013  0.0  0.2  20424  6320 ?        S    09:16   0:01 /usr/sbin/chronyd -n -F 1
+root        1014  0.0  0.8 339188 22236 ?        Ssl  09:16   0:04 /usr/sbin/NetworkManager --no-daemon
+root        1017  0.0  0.2  17960  7028 ?        Ss   09:16   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+_chrony     1049  0.0  0.1  12120  3408 ?        S    09:16   0:00 /usr/sbin/chronyd -n -F 1
+root        1064  0.0  0.5 391608 14312 ?        Ssl  09:16   0:00 /usr/sbin/ModemManager
+root        1107  0.1  0.1 224156  2936 ?        Sl   09:16   0:47 /usr/bin/VBoxDRMClient
+root        1110  0.0  0.1 360236  3704 ?        Sl   09:16   0:12 /usr/sbin/VBoxService
+root        1169  0.0  0.4  31992 13224 ?        Ss   09:16   0:00 /usr/sbin/cupsd -l
+root        1176  0.0  1.2 128700 32872 ?        Ssl  09:16   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+cups-br+    1215  0.0  0.8 207544 22856 ?        Ssl  09:16   0:00 /usr/sbin/cups-browsed
+root        1225  0.0  0.3 387188 10688 ?        Ssl  09:16   0:00 /usr/sbin/gdm3
+root        1263  0.0  0.0      0     0 ?        S    09:16   0:00 [psimon]
+rtkit       1407  0.0  0.1  87408  3632 ?        SNsl 09:16   0:00 /usr/libexec/rtkit-daemon
+colord      1800  0.0  0.6 320076 16740 ?        Ssl  09:16   0:00 /usr/libexec/colord
+root        1831  0.0  0.4 321684 11852 ?        Ssl  09:16   0:24 /usr/libexec/upowerd
+root        2130  0.0  0.2 311872  7968 ?        Ssl  09:16   0:00 /usr/libexec/power-profiles-daemon
+root        2177  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/u13:1-ttm]
+root        2178  0.0  0.0      0     0 ?        I<   09:16   0:00 [kworker/u12:1-ttm]
+root        2282  0.0  0.4 388476 11696 ?        Sl   09:16   0:00 gdm-session-worker [pam/gdm-password]
+habiba      2352  0.0  0.5  23844 15180 ?        Ss   09:17   0:04 /usr/lib/systemd/systemd --user
+habiba      2362  0.0  0.1  23460  4216 ?        S    09:17   0:00 (sd-pam)
+habiba      2382  0.0  0.2  10424  7576 ?        Ss   09:17   0:05 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+habiba      2383  0.0  0.4 108532 12780 ?        Ssl  09:17   0:03 /usr/bin/pipewire
+habiba      2387  0.0  0.4 185844 11336 ?        SLsl 09:17   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+habiba      2388  0.0  0.1   7560  4068 ?        Ss   09:17   0:00 /usr/bin/mpris-proxy
+habiba      2389  0.0  0.8 490348 22792 ?        Ssl  09:17   0:01 /usr/bin/wireplumber
+habiba      2390  0.0  0.2  87412  5700 ?        Ssl  09:17   0:00 /usr/bin/pipewire -c filter-chain.conf
+habiba      2391  0.0  0.4 184196 13196 ?        Ssl  09:17   0:00 /usr/bin/pipewire-pulse
+habiba      2426  0.0  0.2 170796  6680 tty2     Ssl+ 09:17   0:00 /usr/libexec/gdm-wayland-session /usr/bin/gnome-session --session=ubuntu
+habiba      2456  0.0  0.3 175208  9412 tty2     Sl+  09:17   0:00 /usr/libexec/gnome-session-init-worker ubuntu
+habiba      2494  0.0  0.2 689692  7828 ?        Ssl  09:17   0:00 /usr/libexec/xdg-document-portal
+habiba      2533  0.0  0.2 310092  6948 ?        Ssl  09:17   0:00 /usr/libexec/xdg-permission-store
+root        2547  0.0  0.0   2792  2300 ?        Ss   09:17   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+habiba      2619  0.0  0.2  97560  8024 ?        Ssl  09:17   0:00 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+habiba      2620  0.0  0.2  89808  5892 ?        Ssl  09:17   0:00 /usr/libexec/gnome-session-ctl --monitor
+habiba      2623  0.0  0.2  10484  6816 ?        Ss   09:17   0:00 /usr/bin/ssh-agent -D
+habiba      2632  0.0  0.3 315652  9152 ?        Ssl  09:17   0:00 /usr/libexec/gvfsd
+habiba      2651  0.0  0.2 474700  7832 ?        Sl   09:17   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+habiba      2654  0.0  0.4 542132 11500 ?        Ssl  09:17   0:00 /usr/libexec/gnome-session-service --session=ubuntu
+habiba      2678  1.6 16.4 4058248 445896 ?      Ssl  09:17   6:47 /usr/bin/gnome-shell --mode=ubuntu
+habiba      2735  0.0  0.2 381076  8020 ?        Ssl  09:17   0:00 /usr/libexec/at-spi-bus-launcher
+habiba      2743  0.0  0.1   8612  5300 ?        S    09:17   0:01 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+habiba      2745  0.0  0.2 168688  7884 ?        Sl   09:17   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+habiba      2764  0.0  0.8 659700 23560 ?        Sl   09:17   0:00 /usr/libexec/gnome-shell-calendar-server
+habiba      2771  0.0  1.7 610768 46760 ?        Ssl  09:17   0:00 /usr/libexec/evolution-source-registry
+habiba      2788  0.0  1.2 2662320 32772 ?       Sl   09:17   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+habiba      2793  0.0  0.4 388212 11828 ?        Ssl  09:17   0:14 /usr/bin/ibus-daemon --panel disable
+habiba      2794  0.0  0.3 256340 10512 ?        Ssl  09:17   0:00 /usr/libexec/gsd-a11y-settings
+habiba      2795  0.0  0.3 254336 10484 ?        Ssl  09:17   0:00 /usr/libexec/gsd-color
+habiba      2799  0.0  0.4 262708 12568 ?        Ssl  09:17   0:00 /usr/libexec/gsd-datetime
+habiba      2800  0.0  0.4 393460 11064 ?        Ssl  09:17   0:00 /usr/libexec/gsd-housekeeping
+habiba      2801  0.0  0.3 385676  8212 ?        Ssl  09:17   0:00 /usr/libexec/gsd-keyboard
+habiba      2804  0.0  0.5 562488 15060 ?        Ssl  09:17   0:00 /usr/libexec/gsd-media-keys
+habiba      2808  0.0  0.5 553140 15460 ?        Ssl  09:17   0:01 /usr/libexec/gsd-power
+habiba      2809  0.0  0.5 330168 14344 ?        Ssl  09:17   0:00 /usr/libexec/gsd-print-notifications
+habiba      2810  0.0  0.3 402184  8372 ?        Ssl  09:17   0:00 /usr/libexec/gsd-rfkill
+habiba      2813  0.0  0.2 172432  7592 ?        Ssl  09:17   0:00 /usr/libexec/gsd-screensaver-proxy
+habiba      2815  0.0  0.4 469944 12980 ?        Ssl  09:17   0:00 /usr/libexec/gsd-sharing
+habiba      2816  0.0  0.3 388252  9644 ?        Ssl  09:17   0:00 /usr/libexec/gsd-smartcard
+habiba      2821  0.0  0.3 257488 10800 ?        Ssl  09:17   0:00 /usr/libexec/gsd-sound
+habiba      2829  0.0  1.3 719912 35704 ?        Sl   09:17   0:02 /usr/bin/update-notifier
+habiba      2831  0.0  2.5 842496 67852 ?        Sl   09:17   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+habiba      2835  0.0  0.3 312172  9660 ?        Sl   09:17   0:00 /usr/libexec/gsd-disk-utility-notify
+habiba      2838  0.0  0.3 548484 10184 ?        Ssl  09:17   0:00 /usr/libexec/gsd-usb-protection
+habiba      2839  0.0  0.3 392960 10824 ?        Ssl  09:17   0:00 /usr/libexec/gsd-wwan
+habiba      2871  0.0  1.1 469392 32060 ?        Sl   09:17   0:00 /usr/libexec/goa-daemon
+habiba      2973  0.0  0.4 475812 12644 ?        Sl   09:17   0:00 /usr/libexec/gsd-printer
+habiba      3004  0.0  0.9 895956 26928 ?        Ssl  09:17   0:00 /usr/libexec/evolution-calendar-factory
+habiba      3012  0.0  0.3 390540 10484 ?        Sl   09:17   0:00 /usr/libexec/goa-identity-service
+habiba      3016  0.0  0.3 245596  8244 ?        Sl   09:17   0:00 /usr/libexec/ibus-dconf
+habiba      3018  0.0  1.4 503228 38028 ?        Sl   09:17   0:05 /usr/libexec/ibus-extension-gtk3
+habiba      3025  0.0  0.2 311096  8068 ?        Sl   09:17   0:00 /usr/libexec/ibus-portal
+habiba      3026  0.0  1.1 944980 31600 ?        SNsl 09:17   0:06 /usr/libexec/localsearch-3
+habiba      3028  0.0  0.7 631796 21660 ?        Ssl  09:17   0:02 /usr/libexec/xdg-desktop-portal
+habiba      3031  0.0  1.2 2663336 32792 ?       Sl   09:17   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+habiba      3064  0.0  1.7 698528 46356 ?        Ssl  09:17   0:00 /usr/libexec/xdg-desktop-portal-gnome
+habiba      3077  0.0  0.4 610844 12380 ?        Ssl  09:17   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+habiba      3084  0.0  1.1 828608 31992 ?        Ssl  09:17   0:00 /usr/libexec/evolution-addressbook-factory
+habiba      3100  0.0  0.3 392472  9568 ?        Ssl  09:17   0:04 /usr/libexec/gvfs-afc-volume-monitor
+habiba      3111  0.0  0.2 310480  7428 ?        Ssl  09:17   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+habiba      3121  0.0  0.2 310432  7336 ?        Ssl  09:17   0:00 /usr/libexec/gvfs-goa-volume-monitor
+habiba      3126  0.0  0.2 311448  7944 ?        Ssl  09:17   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+habiba      3137  0.0  0.3 171900  8204 ?        Sl   09:17   0:05 /usr/libexec/ibus-engine-simple
+habiba      3275  0.0  0.2 171428  7372 ?        Ssl  09:17   0:00 /usr/libexec/gvfsd-metadata
+habiba      3314  0.0  0.2 165344  6776 ?        Ssl  09:17   0:00 /usr/libexec/dconf-service
+habiba      3338  0.0  0.3 536972  9968 ?        Sl   09:17   0:00 /usr/libexec/gvfsd-trash --spawner :1.21 /org/gtk/gvfs/exec_spaw/0
+habiba      3478  0.0  1.1 494816 30412 ?        Ssl  09:17   0:00 /usr/libexec/xdg-desktop-portal-gtk
+habiba      3517  0.0  0.2 303928  6536 ?        Ssl  09:17   0:00 /snap/snapd-desktop-integration/391/usr/bin/user-session-helper /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+habiba      3588  0.0  1.3 440372 35316 ?        Sl   09:17   0:00 /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+habiba      3816  0.0  0.9 638412 25932 ?        Sl   09:17   0:00 /usr/libexec/gvfsd-http --spawner :1.21 /org/gtk/gvfs/exec_spaw/1
+habiba      3841  0.0  2.6 212440 71136 ?        S    09:17   0:03 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.DJ24Y3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients -enable-ei-portal
+habiba      3852  0.0  0.5 394456 15340 ?        Ssl  09:17   0:00 /usr/libexec/gsd-xsettings
+habiba      3865  0.0  4.3 1130532 118260 ?      Sl   09:17   0:01 /usr/libexec/mutter-x11-frames
+habiba      3904  0.0  2.6 374016 72524 ?        Sl   09:17   0:00 /usr/libexec/ibus-x11
+habiba      3985  0.0  0.0  19484  1428 ?        S    09:20   0:00 VBoxClient --clipboard
+habiba      3986  0.0  3.8 296712 103356 ?       Sl   09:20   0:03 VBoxClient --clipboard
+habiba      4082  0.9 15.4 1819708 418488 ?      Sl   09:26   4:03 ptyxis --new-window
+habiba      4100  0.0  0.2 239944  7976 ?        Ssl  09:26   0:07 /usr/libexec/ptyxis-agent --socket-fd=3 --rlimit-nofile=1024
+habiba      4126  0.0  0.2  11292  5732 pts/0    Ss   09:26   0:00 /usr/bin/bash
+root        4375  0.0  1.7 504860 47408 ?        Ssl  09:59   0:06 /usr/libexec/fwupd/fwupd
+root       11267  0.0  0.0      0     0 ?        I<   11:28   0:00 [kworker/0:2H]
+root       11713  0.0  0.0      0     0 ?        I    12:09   0:03 [kworker/u9:2-events_unbound]
+root       13590  0.0  0.0      0     0 ?        I    14:29   0:03 [kworker/u10:2-events_power_efficient]
+root       13660  0.0  0.0      0     0 ?        I    14:49   0:02 [kworker/u9:1-events_unbound]
+root       13757  0.0  0.0      0     0 ?        I    15:29   0:02 [kworker/u10:1-flush-8:0]
+root       13760  0.1  0.0      0     0 ?        I    15:30   0:03 [kworker/u10:4-events_unbound]
+root       14048  0.0  0.0      0     0 ?        I    15:36   0:00 [kworker/u9:3-events_unbound]
+root       14072  0.0  0.0      0     0 ?        I<   15:36   0:02 [kworker/1:2H-kblockd]
+root       14284  0.0  0.0      0     0 ?        I    15:50   0:01 [kworker/0:0-events]
+habiba     14307  0.0  2.7 3195224 74684 ?       Sl   15:50   0:00 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+root       14406  0.0  0.0      0     0 ?        I    15:57   0:00 [kworker/1:0-cgroup_free]
+root       14417  0.0  0.0      0     0 ?        I<   15:59   0:00 [kworker/1:0H]
+root       14447  0.0  0.0      0     0 ?        I    16:00   0:00 [kworker/0:1]
+root       14520  0.2  0.0      0     0 ?        I    16:08   0:01 [kworker/1:1-events]
+habiba     14764  0.8  1.0 262484 29040 ?        SNl  16:17   0:00 /usr/libexec/localsearch-extractor-3 --socket-fd 3
+habiba     14768  5.0  0.1  11292  3776 pts/0    S+   16:17   0:00 /usr/bin/bash
+habiba     14782  150  0.1  12504  4820 pts/0    R+   16:17   0:00 ps aux
+habiba     14783  0.0  0.2  16112  7260 pts/0    S+   16:17   0:00 tee -a /home/habiba/OS_Project/reports/system_report.txt
