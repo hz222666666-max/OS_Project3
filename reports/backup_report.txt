@@ -1,2 +1,9 @@
 ===== BACKUP AND RESTORE REPORT =====
 Backup created successfully: /home/habiba/OS_Project/Test_Management/Backups/backup_2026-12-01_16-23-46.tar.gz
+===== BACKUP AND RESTORE REPORT =====
+Backup created: /home/habiba/OS_Project/Test_Management/Backups/backup_2026-12-01_21-33-48.tar.gz
+Restored: /home/habiba/OS_Project/Test_Management/Backups/backup_2026-12-01_21-33-48.tar.gz
+===== BACKUP AND RESTORE REPORT =====
+Backup created: /home/habiba/OS_Project/Test_Management/Backups/backup_2026-12-01_21-39-55.tar.gz
+===== BACKUP AND RESTORE REPORT =====
+Restored: /home/habiba/OS_Project/Test_Management/Backups/backup_2026-12-01_21-39-55.tar.gz

@@ -1,3 +1,6 @@
 Subproject_2/c/hello
 Subproject_2/cpp/hello
 *.class
+Test_Management/Backups/
+Test_Management/backup_test.txt
+Restored_Test_Management/
